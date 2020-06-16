@@ -15,9 +15,10 @@ Or you can download the source from this repository and reference the libraries.
 
 A couple of namespaces are important to add to the top of your class file or controller.
 
-`using Scryber.Components`
-
-`using Scryber.Components.Mvc //for MVC applications.`
+```csharp
+using Scryber.Components
+using Scryber.Components.Mvc //for MVC applications.
+```
 
 ## Create A Document
 
@@ -33,4 +34,22 @@ doc.Pages.Add(pg);
 PDFLabel label = new PDFLabel();
 label.Text = "Hello World";
 pg.Contents.Add(label);
+```
+
+It's an object graph that can be added to and built up.
+
+## Output the PDF
+
+To create your pdf simply take the document and generate the pdf.
+
+From your console or UI application
+
+```csharp
+doc.ProcessDocument([pathOrStream]);
+```
+
+or using the MVC extension methods that return an IActionResult
+
+```csharp
+this.PDF(doc);
 ```
