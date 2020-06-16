@@ -1,5 +1,3 @@
-# Welcome to the scryber.core wiki!
-
 Scryber is a great solution for developing PDF documents for your dotnet core applications. With full support for styles, binding to data sources and adaptive layout.
 
 ## Getting Started
