@@ -1,4 +1,4 @@
-Scryber is a great solution for developing PDF documents for your dotnet core applications. With full support for styles, binding to data sources and adaptive layout.
+Scryber is a great solution for building PDF documents for your dotnet core applications. With full support for styles, binding to data sources and adaptive layout. It's fully native c# and easy to use as a coded, or declarative document description.
 
 ## Getting Started
 
@@ -8,6 +8,8 @@ The easiest way to start is to use the NuGet packages available here.
 * Dot Net MVC Applications : [https://www.nuget.org/packages/Scryber.Core.Mvc/](https://www.nuget.org/packages/Scryber.Core.Mvc/)
 
 _(The MVC package simply adds a couple of controller extensions, to make it easy to generate your PDF to an action result, along with the latest core package)_
+
+Or you can download the source from this repository and reference the libraries.
 
 ## Namespaces
 
@@ -19,3 +21,16 @@ A couple of namespaces are important to add to the top of your class file or con
 
 ## Create A Document
 
+Or, aka - Hello World in C#
+
+```csharp
+//create a document structure
+var doc = new PDFDocument();
+
+PDFPage pg = new PDFPage();
+doc.Pages.Add(pg);
+
+PDFLabel label = new PDFLabel();
+label.Text = "Hello World";
+pg.Contents.Add(label);
+```
