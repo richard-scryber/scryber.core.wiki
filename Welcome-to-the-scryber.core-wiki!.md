@@ -65,7 +65,6 @@ Create a new file in your code `HelloWorld.pdfx` and paste the contents below _(
 <pdf:Document xmlns:pdf="https://www.scryber.co.uk/schemas/core/release/v1/Scryber.Components.xsd"
               xmlns:styles="https://www.scryber.co.uk/schemas/core/release/v1/Scryber.Styles.xsd">
     <Pages>
-       
         <pdf:Page>
             <Content>
                 <pdf:Label>Hello World, from scryber.</pdf:Label>
@@ -74,3 +73,5 @@ Create a new file in your code `HelloWorld.pdfx` and paste the contents below _(
     </Pages>
 </pdf:Document>
 ```
+
+And then you can load the pdf from the template, or generate directly.
