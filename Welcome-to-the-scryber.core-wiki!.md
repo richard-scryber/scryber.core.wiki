@@ -53,3 +53,24 @@ or using the MVC controller extension methods that return an IActionResult
 ```csharp
 return this.PDF(doc);
 ```
+
+## Creating a template
+
+One of the real advantages of scryber is the use of XML templates to describe your documents, pages, styles, or components.
+
+Create a new file in your code `HelloWorld.pdfx` and paste the contents below _(the pdfx file extension is a convention we use to describe our document types)_
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<pdf:Document xmlns:pdf="https://www.scryber.co.uk/schemas/core/release/v1/Scryber.Components.xsd"
+              xmlns:styles="https://www.scryber.co.uk/schemas/core/release/v1/Scryber.Styles.xsd">
+    <Pages>
+       
+        <pdf:Page>
+            <Content>
+                <pdf:Label>Hello World, from scryber.</pdf:Label>
+            </Content>
+       </pdf:Page>
+    </Pages>
+</pdf:Document>
+```
