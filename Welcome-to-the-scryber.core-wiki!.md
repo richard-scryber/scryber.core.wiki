@@ -17,7 +17,7 @@ A couple of namespaces are important to add to the top of your class file or con
 
 ```csharp
 using Scryber.Components;
-using Scryber.Components.Mvc //for MVC applications.
+using Scryber.Components.Mvc; //for MVC applications.
 ```
 
 ## Create A Document
