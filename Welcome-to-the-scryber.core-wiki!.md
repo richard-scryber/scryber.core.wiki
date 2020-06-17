@@ -16,7 +16,7 @@ Or you can download the source from this repository and reference the libraries.
 A couple of namespaces are important to add to the top of your class file or controller.
 
 ```csharp
-using Scryber.Components
+using Scryber.Components;
 using Scryber.Components.Mvc //for MVC applications.
 ```
 
