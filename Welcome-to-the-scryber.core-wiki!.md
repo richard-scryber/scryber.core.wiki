@@ -22,7 +22,7 @@ using Scryber.Components.Mvc //for MVC applications.
 
 ## Create A Document
 
-Or, aka - Hello World in C#
+AKA - Hello World in C#
 
 ```csharp
 //create a document structure
@@ -48,8 +48,8 @@ From your console or UI application
 doc.ProcessDocument([pathOrStream]);
 ```
 
-or using the MVC extension methods that return an IActionResult
+or using the MVC controller extension methods that return an IActionResult
 
 ```csharp
-this.PDF(doc);
+return this.PDF(doc);
 ```
