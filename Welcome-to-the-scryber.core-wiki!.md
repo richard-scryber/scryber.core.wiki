@@ -1,4 +1,4 @@
-Scryber is a great solution for building PDF documents for your dotnet core applications. With full support for styles, binding to data sources and adaptive layout. It's fully native c# and easy to use as a coded, or declarative document description.
+The Scryber document engine is a great solution for building PDF documents for your dotnet core applications. With full support for styles, binding to data sources and adaptive layout. It's fully native c# and easy to use as a coded, or declarative document description.
 
 ## Getting Started
 
