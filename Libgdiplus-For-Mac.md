@@ -1,6 +1,6 @@
 ## The Issue
 
-If you are running scryber, or any other application that requires the GDI+ library), from Visual Studio for Mac or Linux, then you might encounter the following error...
+If you are running scryber, or any other application that requires the GDI+ library, from Visual Studio for Mac or Linux, then you might encounter the following error...
 
 ```
 The type initializer for ‘System.Drawing.GDIPlus’ threw an exception. — -> 
