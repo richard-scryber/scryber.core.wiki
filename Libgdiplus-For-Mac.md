@@ -8,7 +8,7 @@ System.DllNotFoundException: Unable to load DLL ‘gdiplus’:
 The specified module or one of its dependencies could not be found.
 ```
 
-Unfortunately the libgdiplus libraries are not by default part of the DotNet Core app. (As of version 3.1.5, and 5.0 looks like it suffers the same).
+Unfortunately the libgdiplus libraries are not, by default, part of the DotNet Core app. (As of version 3.1.5, and 5.0 looks like it suffers the same).
 
 ## Getting the library
 
