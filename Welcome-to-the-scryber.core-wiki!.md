@@ -36,7 +36,7 @@ label.Text = "Hello World";
 pg.Contents.Add(label);
 ```
 
-It's an object graph that can be added to and built up.
+It's very simple, that can be added to and built up.
 
 ## Output the PDF
 
